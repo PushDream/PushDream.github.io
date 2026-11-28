@@ -259,6 +259,36 @@
 
                 <article class="project project--feature">
                     <div class="project__head">
+                        <p class="project__kicker">Open-source vulnerability prioritisation</p>
+                        <h3>Exposure Ledger</h3>
+                    </div>
+                    <p class="project__text">
+                        A tool I built to answer which known vulnerabilities in deployed services matter first. It reads each service's SBOM, checks advisories, known exploitation and exploit likelihood, verifies whether the service is really reachable from the internet, and explains every priority in one line. It also flags malicious packages, maps forgotten subdomains and open ports, and tracks time to fix.
+                    </p>
+                    <dl class="facts">
+                        <div><dt>11</dt><dd>language package ecosystems</dd></div>
+                        <div><dt>7</dt><dd>Linux distributions</dd></div>
+                        <div><dt>5</dt><dd>evidence sources, incl. CISA KEV &amp; EPSS</dd></div>
+                        <div><dt>89</dt><dd>automated tests on every push</dd></div>
+                    </dl>
+                    <pre class="snippet"><code><span class="t-prompt">$</span> python3 ledger.py audit --inventory inventory.json --sync --check-exposure
+<span class="snippet__note"># advisories, known exploitation, reachability, fix plan, SARIF for GitHub</span></code></pre>
+                    <div class="project__foot">
+                        <ul class="chips chips--small">
+                            <li class="chip">Python</li>
+                            <li class="chip">Vulnerability Management</li>
+                            <li class="chip">SBOM</li>
+                            <li class="chip">GitHub Actions</li>
+                        </ul>
+                        <span class="project__links">
+                            <a href="https://github.com/PushDream/exposure-ledger" target="_blank" rel="noopener noreferrer" class="text-link">View on GitHub ↗</a>
+                            <a href="https://github.com/marketplace/actions/exposure-ledger" target="_blank" rel="noopener noreferrer" class="text-link">GitHub Marketplace ↗</a>
+                        </span>
+                    </div>
+                </article>
+
+                <article class="project project--feature">
+                    <div class="project__head">
                         <p class="project__kicker">Open-source DNS &amp; domain diagnostics</p>
                         <h3>DomainProbe</h3>
                     </div>
@@ -301,21 +331,6 @@
                         </div>
                     </article>
 
-                    <article class="project">
-                        <div class="project__head">
-                            <p class="project__kicker">Trust &amp; Security Research</p>
-                            <h3>Subverse</h3>
-                        </div>
-                        <p class="project__text">
-                            Research into adversarial trust, perception, and automated content generation, with emphasis on how people evaluate signals, credibility, and security risk online.
-                        </p>
-                        <div class="project__foot">
-                            <ul class="chips chips--small">
-                                <li class="chip">Security Ethics</li>
-                                <li class="chip">Research</li>
-                            </ul>
-                        </div>
-                    </article>
                 </div>
             </div>
         </section>
