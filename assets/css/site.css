@@ -304,7 +304,7 @@ mark.hl {
 .work__pair .project { border-top: 1.5px solid var(--ink); padding-top: 18px; }
 @media (min-width: 900px) {
     .work__pair { grid-template-columns: 1.3fr 1fr; gap: 48px; }
-    .work__pair .project:last-child { margin-top: 56px; }
+    .work__pair .project + .project { margin-top: 56px; }
 }
 
 .chips { list-style: none; display: flex; flex-wrap: wrap; gap: 4px 0; }
